@@ -9,6 +9,7 @@
 * ```reporting_update.sh```: Skript um Icingaweb2-Modul Reporting upzudaten.
 
 ## Zertifikate
+* ```check_cert_jks.sh```: Skript um lokal über den Icinga-Agenten ein Zertifikat in einem Java-Keystore auf Gültigkeit zu überprüfen.
 * ```check_ssl_crl.sh```: Skript um Certificate Revocation Lists (CRL) auf Gültigkeit zu überprüfen.
 
 ## F5 (WAF)
