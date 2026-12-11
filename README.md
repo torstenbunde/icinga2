@@ -11,6 +11,7 @@
 ## Zertifikate
 * ```check_cert_jks.sh```: Skript um lokal über den Icinga-Agenten ein Zertifikat in einem Java-Keystore auf Gültigkeit zu überprüfen.
 * ```check_ssl_crl.sh```: Skript um Certificate Revocation Lists (CRL) auf Gültigkeit zu überprüfen.
+* ```check_x509_daemon.sh```: Skript um zu prüfen ob icinga-x509 in einer Master-Master-Installation (HA) nur auf dem aktiven Knoten mit der vIP läuft.
 
 ## F5 (WAF)
 * ```check_f5_time.sh```: Check um Zeitabweichung zweier F5-WAF-Systeme zu prüfen.
